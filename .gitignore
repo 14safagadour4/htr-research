@@ -1,0 +1,6 @@
+iahcc_train_subset/
+iahcc_val_subset/
+my_dataset/
+models/
+*.zip
+*.safetensors
