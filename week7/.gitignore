@@ -1,3 +1,16 @@
 models/
 iahcc_train_subset/
 iahcc_val_subset/
+*.pth
+*.safetensors
+*.zip
+*.npy
+*.jpg
+*.jpeg
+*.DS_Store
+__pycache__/
+models/
+iahcc_train_subset/
+iahcc_val_subset/
+my_dataset/
+airwriting_venv/
